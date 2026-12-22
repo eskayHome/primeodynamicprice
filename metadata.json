@@ -1,0 +1,6 @@
+{
+  "name": "Primeo Pulse — Dynamic Electricity Tariffs",
+  "description": "Live 15-minute and historical dynamic electricity price tracker, load-shift planner, and regional tariff analyzer for Primeo Energie in Wangen bei Olten (AVAG).",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
